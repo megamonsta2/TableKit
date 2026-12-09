@@ -1,6 +1,6 @@
 [package]
-name = "ffrostflame/tablekit"
-version = "0.2.2"
+name = "megamonsta2/tablekit"
+version = "0.2.5"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 
